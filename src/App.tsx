@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import type { User, ApiResponse } from './types/User';
 
-const API_URL = 'http://localhost:3000/api/users';
+const API_URL = 'https://node-api-basic-ptcn.onrender.com/api/users';
 
 function App() {
     const [users, setUsers] = useState<User[]>([]);
